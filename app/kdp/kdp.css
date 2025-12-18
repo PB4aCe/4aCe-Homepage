@@ -1,0 +1,56 @@
+.kdp-page {
+  min-height: 100vh;
+  background: #f6f7f9;
+  padding: 80px 20px;
+}
+
+.kdp-card {
+  background: #ffffff;
+  color: #111;
+}
+
+/* TITEL FIX */
+.kdp-card h1,
+.kdp-card h2 {
+  color: #111 !important;
+  text-shadow: none !important;
+}
+
+/* TEXT */
+.kdp-intro,
+.kdp-info,
+.kdp-field label {
+  color: #444;
+}
+
+/* KEIN BAUSTELLEN-GELB */
+.kdp-card * {
+  background-image: none !important;
+}
+
+/* === ABSOLUTER BAUSTELLEN-KILL === */
+body:not(.construction) .noise,
+body:not(.construction) .light-rays,
+body:not(.construction) .construction-overlay,
+body:not(.construction) .scene::before,
+body:not(.construction) .scene::after {
+  display: none !important;
+  background: none !important;
+  content: none !important;
+}
+
+body:not(.construction),
+body:not(.construction)::before,
+body:not(.construction)::after {
+  background: #f6f7f9 !important;
+}
+
+.kdp-logo {
+  display: block;
+  margin: 0 auto 2rem;
+  max-width: 180px;
+  height: auto;
+  opacity: 0.95;
+  filter: drop-shadow(0 6px 14px rgba(0,0,0,0.08));
+}
+
